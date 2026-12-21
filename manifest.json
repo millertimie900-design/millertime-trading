@@ -1,0 +1,32 @@
+{
+  "name": "Millertime — AI Trading",
+  "short_name": "Millertime",
+  "description": "AI-assisted trading tools for your Alpaca account",
+  "start_url": "./mobile",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#020617",
+  "theme_color": "#06b6d4",
+  "categories": ["finance", "business", "productivity"],
+  "icons": [
+    {
+      "src": "./placeholder.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Earnings Widget",
+      "short_name": "Widget",
+      "description": "Real-time earnings display",
+      "url": "./widget"
+    },
+    {
+      "name": "Dashboard",
+      "short_name": "Dash",
+      "url": "./dashboard"
+    }
+  ]
+}
