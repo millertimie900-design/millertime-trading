@@ -13,4 +13,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://millertimetrading.com/sitemap.xml
+Sitemap: https://millertimie900-design.github.io/millertime-trading/sitemap.xml
