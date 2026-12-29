@@ -1,8 +1,8 @@
 {
-  "name": "Millertime — AI Trading",
+  "name": "Millertime — Private trading project",
   "short_name": "Millertime",
-  "description": "AI-assisted trading tools for your Alpaca account",
-  "start_url": "./mobile",
+  "description": "A private automated trading project, built and run by one person. For education only; not investment advice.",
+  "start_url": "./",
   "display": "standalone",
   "orientation": "portrait",
   "background_color": "#020617",
@@ -17,12 +17,6 @@
     }
   ],
   "shortcuts": [
-    {
-      "name": "Earnings Widget",
-      "short_name": "Widget",
-      "description": "Real-time earnings display",
-      "url": "./widget"
-    },
     {
       "name": "Dashboard",
       "short_name": "Dash",
